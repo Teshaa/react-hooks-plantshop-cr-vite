@@ -1,4 +1,4 @@
-# Phase 2 Code Challenge: Plantsy
+<!-- # Phase 2 Code Challenge: Plantsy
 
 ## Demo
 
@@ -90,4 +90,56 @@ Example Response:
   "image": "./images/aloe.jpg",
   "price": 15.99
 }
+``` -->
+# Plant Shop
+
+A React app for browsing and managing a plant shop's inventory. The front end connects to a local json-server backend to load and save plant data.
+
+## Features
+
+- View all plants on page load (fetched from the backend with `useEffect`)
+- Add a new plant using the form (POST request)
+- Mark a plant as "Out of Stock" (client-side only, resets on refresh)
+- Search plants by name with a live, case-insensitive filter
+
+## Installation
+
+1. Fork and clone this repository to your local machine.
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+## Usage
+
+Start the backend in one terminal:
+
+```bash
+npm run server
 ```
+
+Start the React app in another terminal:
+
+```bash
+npm run dev
+```
+
+Open the local URL printed in the terminal.
+
+- Use the **New Plant** form to add a plant.
+- Click **In Stock** on a card to mark it as **Out of Stock**.
+- Type in the search box to filter plants by name.
+
+To run the tests:
+
+```bash
+npm run test
+```
+
+## Tech Stack
+
+- React
+- Vite
+- json-server
